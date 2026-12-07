@@ -1,0 +1,10 @@
+Build a simple banking system that lets someone manage their money.
+
+Requirements:
+- Start with a balance of £500.
+- Allow the user to deposit money.
+- Allow the user to withdraw money.
+- Display their current balance.
+- Prevent withdrawals that exceed their balance.
+- Prevent deposits or withdrawals of negative amounts.
+- Display an appropriate message after each transaction.
