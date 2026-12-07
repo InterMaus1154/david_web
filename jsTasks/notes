@@ -1,0 +1,24 @@
+Challenge 1: Variables
+Create three variables:
+- name containing your name
+- age containing your age
+- favouriteSport containing your favourite sport
+- Then use console.log() to print a sentence containing all three.
+
+Challenge 2: Basic maths
+Create two variables:
+Print:
+- Sum
+- Difference
+- Product
+- Division
+
+Challenge 3: If statements
+Create a variable called age.
+Write an if statement that:
+- Prints "You are an adult" if age is 18 or above.
+- Prints "You are a minor" otherwise.
+
+Challenge 4: Even or odd
+Create a number variable.
+Use an if statement and the modulus operator % to determine whether the number is even or odd.
