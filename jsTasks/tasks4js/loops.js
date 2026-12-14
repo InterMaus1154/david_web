@@ -7,7 +7,7 @@ print them out in A x B = C
 
 */
 
-Code = 
+/*Code*/ 
 for (let a = 1; a <= 10; a++) {
   for (let b = 1; b<= 10; b++) {
     let answer = a * b;
@@ -20,7 +20,7 @@ for (let a = 1; a <= 10; a++) {
 2. Create a function countTo, that takes in a number, and using a for loop count up to that number from 1
 */
 
-Code = 
+/*Code*/ 
 function countTo(number) {
   for (let i = 1; i <= number; i++) {
     console.log(i);
@@ -34,7 +34,7 @@ function countTo(number) {
 
 */
 
-Code = 
+/*Code*/ 
 let total = 0:
 
 for (let i = 1; i<= 100; i++) {
