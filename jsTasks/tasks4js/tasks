@@ -7,6 +7,7 @@ print them out in A x B = C
 
 */
 
+Code = 
 for (let a = 1; a <= 10; a++) {
   for (let b = 1; b<= 10; b++) {
     let answer = a * b;
@@ -19,6 +20,12 @@ for (let a = 1; a <= 10; a++) {
 2. Create a function countTo, that takes in a number, and using a for loop count up to that number from 1
 */
 
+Code = 
+function countTo(number) {
+  for (let i = 1; i <= number; i++) {
+    console.log(i);
+  }
+}
 
 
 /*
@@ -27,6 +34,14 @@ for (let a = 1; a <= 10; a++) {
 
 */
 
+Code = 
+let total = 0:
+
+for (let i = 1; i<= 100; i++) {
+  total = total + i;
+}
+
+console.log(total);
 
 
 /*
