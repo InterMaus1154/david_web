@@ -27,9 +27,32 @@ switch(light) {
 }
 
 /*
- 2. Take two numbers, using switch statement for the operator, print out the result. For invalid operator, say it is invalid and what is valid
+
+2. Take two numbers, using switch statement for the operator, print out the result. For invalid operator, say it is invalid and what is valid
  */
 
+// code here
+
+const num1 = 10;
+const num2 = 5;
+const operator = '+';
+
+switch (operator) {
+    case '+':
+        console.log(num1 + num2);
+        break;
+    case '-':
+        console.log(num1 - num2);
+        break; 
+    case '*':
+        console.log(num1 * num2);
+        break;
+    case '/':
+        console.log(num1 / num2);
+        break;
+    default:
+        console.log('Invalid Operator');
+}
 
 /*
     3. Create a function called checkPermission that takes in a role and age.
