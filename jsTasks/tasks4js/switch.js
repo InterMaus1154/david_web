@@ -63,3 +63,28 @@ switch (operator) {
         - customer: always allow access
         - unknown role: deny access
  */
+
+// code here
+function checkPermission(role, age) {
+  switch (role) {
+    case 'admin':
+      if (age > 18) {
+        console.log('Access allowed');
+      } else {
+        console.log('Access denied');
+      }
+    case 'organizer':
+      if (age >= 21) {
+        console.log('Access allowed');
+      } else {
+        console.log('Access denied');
+      }
+      break;
+    case 'customer':
+      console.log('Access allowed');
+    default:
+      console.log('Access denied');
+  }
+}
+
+checkPermission('admin', 20);
