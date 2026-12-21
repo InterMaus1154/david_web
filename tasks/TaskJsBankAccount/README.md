@@ -27,3 +27,5 @@ There should be three classes:
 - in each case, record a transaction object. If it was withdraw, the amount is negative, if deposit positive
 - in withdraw check if the requested amount is available in the account
 - it has a `printTransaction` methods, where you should loop over the transactions, and console log them in this format: `Deposited/Withdrew <amount> at <date>`
+
+Create custom errors that you can throw, for example `UserNotAgeEligibleError`
